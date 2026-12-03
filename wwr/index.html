@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage | International Rafting Federation</title>
     <meta name="description"
-        content="Learn how the International Rafting Federation unites rafting communities worldwide through guide training, sport, and competition.">
+        content="Join the International Rafting Federation for guide training, rafting events, and rafting communities worldwide. Explore our trips and sign up for our newsletter.">
     <meta name="author" content="Earl John Dancel">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
-<body>
+<body class="landing">
     <header>
         <img src="images/irf_logo_100x100.webp" alt="International Rafting Federation logo" class="logo">
 
@@ -26,33 +26,45 @@
     </header>
 
     <main>
-        <section class="home-hero">
+        <section class="hero-full">
             <img src="images/raf_07_24kb.jpg" alt="Rafters having fun on the river">
-            <h1>Ride the River. Live the Adventure.</h1>
+            <div class="hero-text">
+                <h1>Ride the River. Live the Adventure.</h1>
+                <p>Pick your river, your level, and your date.</p>
+                <a class="cta-button" href="trips.html">Explore Our Trips</a>
+            </div>
         </section>
 
-        <section class="cta">
-            <h2>Ready for the rapids?</h2>
-            <p>Pick your river, your level, and your date.</p>
-            <a class="cta-button" href="trips.html">Explore Our Trips</a>
+        <section class="wrap tiles">
+            <figure class="tile">
+                <img src="images/raf_05.jpg" alt="Rafters on a river">
+                <figcaption>Rivers</figcaption>
+            </figure>
+            <figure class="tile">
+                <img src="images/raf_03.jpg" alt="Rafters working as a team">
+                <figcaption>Training</figcaption>
+            </figure>
+            <figure class="tile">
+                <img src="images/raf_01.jpg" alt="Rafters in fast rapids">
+                <figcaption>Rapids</figcaption>
+            </figure>
         </section>
 
-        <section class="home-grid">
-            <article class="home-card">
-                <img src="images/raf_08_8kb.webp" alt="Rafters enjoying the river">
-                <h2>Our Purpose</h2>
-                <p>The International Rafting Federation unites rafting communities worldwide through guide
-                    training, sport, and competition.</p>
-            </article>
+        <section class="band">
+            <div class="band-inner feature">
+                <img src="images/raf_02.jpg" alt="Rafters enjoying the river">
+                <div class="feature-box">
+                    <h2>More Than Just The Thrill</h2>
+                    <p>The International Rafting Federation unites rafting communities worldwide through guide
+                        training, sport, and competition. Guided trips from gentle family floats to expert-level
+                        rapids, all gear included, with a safety briefing before every launch.</p>
+                    <a class="cta-button" href="about.html">Join Us</a>
+                </div>
+            </div>
+        </section>
 
-            <article class="home-card">
-                <img src="images/raf_06_8kb.webp" alt="Rafters working as a team">
-                <h2>What We Offer</h2>
-                <p>Guided trips from gentle family floats to expert-level rapids, all gear included, with a
-                    safety briefing before every launch.</p>
-            </article>
-
-            <section class="newsletter">
+        <section class="wrap">
+            <div class="newsletter">
                 <h2>Join Our Newsletter</h2>
                 <form action="#" method="post">
                     <label for="name">Name</label>
@@ -63,7 +75,7 @@
 
                     <button type="submit">Sign Up</button>
                 </form>
-            </section>
+            </div>
         </section>
     </main>
 
