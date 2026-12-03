@@ -305,6 +305,163 @@ button:focus {
     height: 220px;
 }
 
+/* ===== Home and Trips pages (new) ===== */
+
+/* Home hero: same overlay idea as the About hero.
+   .home-hero is position: relative, so the absolute h1 stays inside it
+   instead of stretching across the whole page. */
+.home-hero {
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+/* Trips title: same banner style as Contact (in the page flow) */
+.cta h1 {
+    position: static;
+    width: auto;
+    margin-bottom: 8px;
+    opacity: 1;
+}
+
+/* Call-to-action block (Home and Trips) */
+.cta {
+    text-align: center;
+}
+
+.cta p {
+    margin: 8px 0 16px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    font-weight: 700;
+    color: var(--accent1-color);
+    text-decoration: none;
+    background-color: var(--accent2-color);
+    border: 2px solid var(--accent2-color);
+    border-radius: 8px;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    color: #fff;
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Card grids: 2 cards on Home, 3 on Trips, stacking on small screens */
+.home-grid,
+.trip-grid {
+    display: grid;
+    gap: 16px;
+    align-items: start;
+}
+
+.home-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.trip-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.home-card,
+.trip-card {
+    margin: 0;
+    padding: 0 0 12px;
+    overflow: hidden;
+    background-color: #fff;
+    border-bottom: 4px solid var(--accent2-color);
+    border-radius: 8px;
+}
+
+.home-card img,
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.home-card h2,
+.trip-card h2 {
+    margin: 12px 16px 4px;
+}
+
+.home-card p,
+.trip-card p {
+    margin: 4px 16px 0;
+    padding: 0;
+}
+
+/* Newsletter sign-up */
+.newsletter {
+    max-width: 480px;
+    margin: 16px auto;
+    padding: 16px;
+    background-color: #fff;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+}
+
+/* Equipment list as a grid of items */
+.equipment ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+    list-style: none;
+}
+
+.equipment li {
+    padding: 8px 12px;
+    background-color: #fff;
+    border-left: 4px solid var(--accent2-color);
+    border-radius: 4px;
+}
+
+/* Trip comparison table */
+.trip-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+caption {
+    padding: 8px;
+    font-weight: 700;
+    text-align: left;
+    color: var(--primary-color);
+}
+
+th,
+td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+th {
+    color: #fff;
+    background-color: var(--primary-color);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
 @media (max-width: 700px) {
     .contact {
         grid-template-columns: minmax(0, 1fr);
